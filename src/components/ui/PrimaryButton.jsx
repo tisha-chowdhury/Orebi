@@ -1,8 +1,8 @@
 import React from 'react'
 
-const PrimaryButton = (text, className, onClick) => {
+const PrimaryButton = ({text, className, onClick}) => {
   return (
-    <button className={`text-white font-bold px-13 py-4 ${className}`}>
+    <button onClick={onClick} className={`hover:text-white text-fontPrimary border border-fontPrimary font-bold px-13 py-4 bg-transparent hover:bg-fontPrimary cursor-pointer transition-all duration-300 capitalize inline-block ${className}`}>
         {text}
     </button>
   )
